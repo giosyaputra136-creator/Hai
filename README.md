@@ -1,0 +1,2 @@
+# Hai
+Repositori pertama
